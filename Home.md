@@ -1,5 +1,8 @@
-# Java
-public ----------- 公開的
-protected -------- 半公開的
-default(或不寫) --- 預設
-private ---------- 私人的
+# **Java基本教程**
+1. 架構
+`public class test{
+     public static void main(String [] args){
+
+     }
+}
+`
